@@ -7,5 +7,6 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await getApplicationDocumentsDirectory();
   await GetStorage.init();
+
   runApp(const AlmabikeApp());
 }
